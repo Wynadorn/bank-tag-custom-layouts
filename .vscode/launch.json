@@ -1,0 +1,15 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "java",
+      "name": "Run RuneLite",
+      "request": "launch",
+      "mainClass": "com.banktaglayouts.ExamplePluginTest",
+      "vmArgs": "${config:runelite.debug.vmArgs} -ea",
+      "args": "--developer-mode --debug",
+      "projectName": "example-bank-tag-custom-layouts",
+      "cwd": "${workspaceFolder}"
+    }
+  ]
+}
